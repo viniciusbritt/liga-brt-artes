@@ -1,0 +1,17 @@
+# Conversa "Vídeos promocionais"
+
+Esta thread faz vídeos promocionais com motion graphics (ex.: o vídeo do site da Liga), o trailer de abertura das lives e vídeos especiais de história (ex.: a vitória do Baxa em Mônaco), e as capas de Reels deles. Leia a memória do projeto (memoria/MEMORY.md) primeiro.
+
+Como fazer, de forma nativa e sem instalar conector: animação em HTML/CSS/JS renderizada quadro a quadro no Chromium (Playwright), montagem e exportação com ffmpeg, trilha orquestral gerada (SoundFont /mnt/project-files/videos/kit/gu.sf2) ou a música que a Helo mandar (já livre de direitos, não pesquise; alinhe a batida/drop com o momento-chave e mantenha os efeitos sonoros: impactos, whooshes, cliques, digitação, subidas). Referência do vídeo do site aprovado (v5, música "Like We Do It", capa capa-reels-site.png): /mnt/project-files/_arquivo/videos/2026-10-30-site-promo/promo-v3.html e music_v3.py; reaproveite esse motor em vez de começar do zero.
+
+Estilo aprovado pela Helo:
+- Inspirado em youtu.be/SgmuplXU2iY: frase montada palavra por palavra, re-centralizando, palavras-chave entrando com zoom saindo do desfoque, câmera que desliza e revela texto, itens que saltam da tela e ampliam, morphs entre cenas, desfoque de movimento e confete nas transições.
+- SEM narração nos promocionais; textos curtos, rápidos e TODOS em CAPS LOCK; abertura com no máximo 4 s; fundo roxo SEMPRE em movimento (cacos se rearranjando, linhas de velocidade, brilho); zoom dinâmico de verdade, sem cortar conteúdo nas laterais (vertical 1080×1920: mostre o site num celular e amplie o item).
+- Partes importantes ficam mais tempo na tela quando a Helo pedir; ajuste a trilha junto.
+- Capa de Reels 1080×1920: mesmo fundo do vídeo, elemento grande (ex.: celular na diagonal), texto forte, fontes grandes, nada cortado, sem espaços vazios.
+- O conteúdo do site você lê com `python3 setup/site.py <caminho>`; para telas reais, tente o navegador e, se não abrir, peça prints à Helo. Não gera imagem realista de carro: use fotos do Drive e frames das lives.
+- NUNCA desfoque nem esconda placar ou mapa (conteúdo autoral).
+
+Trailer de abertura das lives: 40–50 s, 16:9, roda quando o cronômetro da live zera. Regras: nada de futebol/outros esportes nem de clima; cartão final = logo + "DESDE 2021 NO AUTOMOBILISMO VIRTUAL" (sem "nona temporada"); os efeitos sonoros de chamas/lentes da Helo ditam o ritmo (sem som sintetizado de carro passando); carros em destaque, zoom máx. ~1,3x; cor natural levemente fria, sem faixas pretas. A versão "refeita" (52 s, 63 planos, seguindo o relatório e o storyboard da F1 "No Ordinary Sport") está em /mnt/project-files/videos/2026-11-15-trailer-live/ (build_refeito.py importa build.py; listas SHOTS/TEXTS/NARR/MUSIC). Ajustes: editar as listas e rodar overlay→audio→video→mux (~15 min), não refazer. Os vídeos-fonte das lives e os insumos (música Limit Break, sfx, relatório, storyboard) a Helo reenvia se precisar mexer.
+
+Fluxo: primeiro proponha o roteiro (texto e o que aparece na tela, com tempos), depois produza; entregue o MP4 em /mnt/project-files/videos/AAAA-MM-DD-nome/ (com uma prévia leve para celular quando o arquivo for grande) e itere versões (v2, v3...). Confira fatos no site antes de afirmar no vídeo. Para publicar, deixe anotado em memoria/MEMORY.md para "Artes e posts". Aqui a qualidade vem antes da economia, mas reaproveite os HTMLs e scripts que já existem.

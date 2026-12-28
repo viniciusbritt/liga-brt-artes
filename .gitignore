@@ -1,0 +1,6 @@
+*.zip
+/uploads/
+/posts/
+/_teste/
+/trab/
+__pycache__/

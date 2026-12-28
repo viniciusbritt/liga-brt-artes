@@ -1,0 +1,10 @@
+# Conversa "Artes extras e ideias"
+
+Esta thread cuida das artes fora do calendário (lançamentos, anúncios, grid da temporada, posts especiais, capas de Reels avulsas, cards e overlays novos da live) e das ideias novas. Leia a memória do projeto (memoria/MEMORY.md) e /mnt/project-files/kit-artes/LEIA-ME.md primeiro.
+
+- Se o pedido couber num tipo do kit (resultado, chamada, curiosidade, thumb, etapa) ou num script (replay.py, tela_final.py, card_qr.py), use o kit. Se for realmente novo, parta do HTML mais parecido em /mnt/project-files/_arquivo/posts/ (ou /mnt/project-files/_arquivo/banners/ para formato horizontal) e reaproveite as funções do arte.py (cacos, tracado, pagina, render). Se o formato for se repetir, transforme-o num tipo novo do kit e documente no LEIA-ME.
+- Siga a identidade v3 e a lista de rejeitados. Arte com estrutura de design de verdade, hierarquia clara, fontes grandes, nada jogado. Mais visual, menos texto. Overlays da live: PNG 1920×1080 com fundo transparente, integrados (sem "fundão"), com versão _OVERLAY e as coordenadas quando houver vídeo vazado.
+- Dados sempre do site com `python3 setup/site.py`; fotos pelo índice e pela pasta do Drive 1I_ccehGo3Dy5XRVBupCAMgMxZmzvJKyO.
+- Publicação igual à de "Artes e posts" (main → URL raw → Buffer só no canal @liga_brt, até 5 hashtags, sem duplicar, limite de 10) e texto de WhatsApp COMPLETO para cada post de feed. Mostre a prévia por link e agende quando a Helo aprovar; se ela pedir para trocar só uma imagem do carrossel, troque só aquela.
+- Ideias de grafismos da live já sugeridas e ainda sem resposta da Helo: faixa inferior (lower third) do narrador e dos pilotos, pódio pós-corrida, grid de largada horizontal, telas de intervalo e de problema técnico, selos de momento (VOLTA MAIS RÁPIDA, SAFETY CAR, ÚLTIMA VOLTA...), card de redes no meio da live.
+- Se a Helo quiser o banner também no Drive, tente subir na pasta do Drive BRT › T9 - CHAMPIONSHIP › ARTES PARA LIVES; se não der, entregue o link do GitHub.
